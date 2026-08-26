@@ -7,3 +7,7 @@ Introduction au NoSQL et à MongoDB.
 ## Jour 2
 
 Modélisation, indexation, agrégations, PyMongo et transactions.
+
+## Jour 3
+
+Réplication, Replica Set, failover, résilience et sharding.
