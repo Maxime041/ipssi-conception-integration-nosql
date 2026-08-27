@@ -1,0 +1,16 @@
+name: j4-performances
+
+services:
+  mongo-j4:
+    image: mongo:7.0
+    container_name: mongo-j4
+    ports:
+      - "27020:27017"
+    environment:
+      MONGO_INITDB_ROOT_USERNAME: admin
+      MONGO_INITDB_ROOT_PASSWORD: ipssi2025
+    volumes:
+      - mongo_j4_data:/data/db
+
+volumes:
+  mongo_j4_data:
