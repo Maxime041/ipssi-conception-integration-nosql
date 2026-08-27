@@ -11,3 +11,7 @@ Modélisation, indexation, agrégations, PyMongo et transactions.
 ## Jour 3
 
 Réplication, Replica Set, failover, résilience et sharding.
+
+## Jour 4
+
+Sharding appliqué, performances, diagnostic, agrégations et géospatial.
